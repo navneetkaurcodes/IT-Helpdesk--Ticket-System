@@ -1,0 +1,17 @@
+# Secrets - never commit these
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+
+# Uploaded files (user content, not source code)
+uploads/
+
+# Editor/OS junk
+.vscode/
+.DS_Store
